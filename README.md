@@ -33,8 +33,8 @@ I use AI for much of the implementation. I choose what to build, shape the inter
 ## GitHub activity
 
 <p align="center">
-  <img width="350" alt="GitHub activity for NotKaede-11" src="https://github-readme-stats.vercel.app/api?username=NotKaede-11&hide_rank=true&show_icons=true&custom_title=Public%20activity&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89dceb&border_radius=12&disable_animations=true">
-  <img width="350" alt="Most used languages in my public repositories by code size" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotKaede-11&layout=compact&card_width=400&langs_count=6&custom_title=Languages%20by%20code%20size&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89dceb&border_radius=12&disable_animations=true">
+  <img width="350" alt="GitHub activity for NotKaede-11" src="https://github-stats-extended.vercel.app/api?username=NotKaede-11&hide_rank=true&show_icons=true&custom_title=Public%20activity&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89dceb&border_radius=12&disable_animations=true">
+  <img width="350" alt="Most used languages in my public repositories by code size" src="https://github-stats-extended.vercel.app/api/top-langs/?username=NotKaede-11&layout=compact&card_width=400&langs_count=6&custom_title=Languages%20by%20code%20size&hide_border=true&bg_color=1e1e2e&title_color=cba6f7&text_color=cdd6f4&icon_color=89dceb&border_radius=12&disable_animations=true">
 </p>
 
 <p align="center">
