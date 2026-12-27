@@ -1,4 +1,4 @@
-![Beo · NotKaede-11 · Computer Science student specializing in Data Science in the Philippines. Interests include chess, gaming and manhwa.](assets/fastfetch.svg)
+![Beo · NotKaede-11 · Computer Science student specializing in Data Science in the Philippines. Interests include UI/UX, AI and automation.](assets/fastfetch.svg)
 
 <p align="center">
   <a href="https://builtbybeo.vercel.app/"><img alt="Portfolio" height="28" src="assets/portfolio.svg"></a>&nbsp;
